@@ -25,13 +25,14 @@ export const siteConfig = {
 export const lookLeaseSpecial = {
   id: "look",
   badge: "LOOK & LEASE SPECIAL",
-  text: "Huge Leasing Specials! Act fast for our best rate! Move in by December 31, 2026!",
+  text: "Christmas Special: December Rent Free! Waived Admin Fee When You Apply Within 24-48 Hours! Must Move In by Dec 20, 2026!",
 };
 
 export const floorPlansSpecial = {
   id: "floor-plans-special",
   badge: "LOOK & LEASE SPECIAL",
-  headline: "Special Promotion - Huge Specials",
+  headline:
+    "Christmas Special - December Rent Free & Waived Admin Fee | Apply Within 24-48 Hours ",
   badges: ["1BR from $799", "2BR from $849 "],
   phone: "(903) 357-5214",
   tel: "tel:+19033575214",
@@ -40,10 +41,10 @@ export const floorPlansSpecial = {
 export const lookLeaseOffer = {
   id: "look-lease-offer",
   tagline: "LIMITED TIME OFFER",
-  title: "Look & Lease Special",
+  title: "Christmas & Look & Lease Special",
   subtext:
-    "Act fast to get our best rates while they last. 1BRs from $799, 2BRs from $849.",
-  highlight: " Must move in by December 31, 2026!",
+    "December Rent Free on qualified applications plus Waived Admin Fee when you apply immediately or within 24-48 hours! 1BRs from $799, 2BRs from $849",
+  highlight: " Must  Must move in by December 20, 2026!",
   buttonText: "Call Now: (903) 357-5214",
   buttonHref: "tel:+19033575214",
 };
@@ -58,8 +59,8 @@ export const PromoCardWidgetConfig = {
 
   cards: [
     {
-      title: "Huge Leasing Specials",
-      text: "Act fast to lock in our best rates. Limited availability remaining.",
+      title: "Christmas Leasing Specials",
+      text: "December Rent Free on qualified applications + Waived Admin Fee when applying within 24-48 hours.",
       highlight: "",
       suffix: "",
       theme: "orange",
@@ -67,8 +68,8 @@ export const PromoCardWidgetConfig = {
     {
       title: "Contact Us Today",
       text: "Call us right now for full details.",
-      highlight: "Must move in by December 31, 2026!",
-      suffix: "",
+      highlight: "Must move in by December 20, 2026!",
+      suffix: "Restrictions apply.",
       theme: "blue",
     },
   ],

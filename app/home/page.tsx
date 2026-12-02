@@ -262,7 +262,8 @@ export default function Home() {
     font-size: 20px;
     letter-spacing: -0.02em sm:text-[18px] tracking-[-0.02em] text-[#f5f2ee] letter-spacing: -0.02em; leading-none   px-3 py-1  whitespace-nowrap"
                   >
-                    Special Promotion - Huge Specials
+                    Christmas Special - December Rent Free & Waived Admin Fee |
+                    Apply Within 24-48 Hours
                   </span>
                   <span className="font-[Plus_Jakarta_Sans] text-xs sm:text-[13px] font-semibold text-[#f5f2ee]/80 bg-[#f5f2ee]/15 px-3 py-1 rounded-full whitespace-nowrap">
                     1BR from $799
